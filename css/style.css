@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body{
+   background: url();
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.box{
+    width: 912px;
+    height: 1160.9px;
+    background: white;
+    margin: 0 auto;
+    border-radius: 20px;
+    padding-top: 30px;
+box-shadow: 0px 4px 50px 0px #00000040;
+
+}
+nav{
+    
+    width:819.58px ;
+    height: 30px;
+    margin:0 auto ;
+ 
+}
+.headerimg{
+float: right;
+}
+
+a{
+    text-decoration: none;
+    float: right;
+margin-left: 10px;
+      font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: black;
+  margin-top: 5px;
+}
+.buttonnav{
+    background: black;
+    width: 70px;
+    height: 30px;
+    color: white;
+    float: right;
+    margin-left: 10px;
+font-size: 15px;
+border-radius: 7px;
+}
+header{
+width: 817px;
+height: 404.7px;
+background: #F4F6F5;
+border-radius: 25px;
+margin: 0 auto;
+}
+.header1{
+  
+    float: left;
+    margin-left: 30px;
+    width: 287.85px;
+    height: 325.38px;
+}
+.h1header1{
+    font-size: 45.6px;
+    line-height: 57px;
+    font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-weight: bold;
+}
+.h2header1{
+    font-size: 15.2px;
+    line-height: 57px;
+    font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+margin-top: -40px;
+  text-align: center;
+}
+.buttonheader1{
+    width: 104.97px;
+    height: 38.95px;
+    font-size: 15.2px;
+    font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  float: left;
+  text-align: center;
+margin-top: -30px;
+background: black;
+color: white;
+border-radius: 7px;
+}
+.imgnav{
+    float: left;
+}
+.baner{
+    margin-top: 40px;
+}
+.h2main{
+    text-align: left;
+    margin-left: 70px;
+}
+.main-item{
+    width:788.55px ;
+height: 459.48px;
+
+margin: 0 auto;
+}
+section{
+    width:229.9px;
+    height:384.13px ;
+
+    float: left;
+margin-left: 25px;
+margin-top: 20px;
+}
+h4{
+    color: gray;
+    margin-top: 1px;
+}
+h6{
+    color: gray;
+margin-top: -5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
